@@ -7,17 +7,23 @@
 # Problem Statement 
 ### End User Profile 
 Primary user: Small Business Owner or Manager
+
 User Capabilities:
-* * Comfortable with basic tech (phone/computer)
-* * Understands basic business concepts (cost, revenue, profit, inventory)
+
+* Comfortable with basic tech (phone/computer)
+* Understands basic business concepts (cost, revenue, profit, inventory)
+
 User Deficiencies:
-* * Time constricted
-* * Not tech savvy
-* * Multiple approaches to processes
-* * Inconsistent product forecasting
-* * Blurry financial scope
+
+* Time-constrained
+* Not tech savvy
+* Multiple approaches to processes
+* Inconsistent product forecasting
+* Blurry financial scope
+
 What this means for InventoryIQ:
-Our product needs to be quick, simple, mistake-resistant, and turn data into clear actions
+
+Our product needs to be **quick**, **simple**, **mistake-resistant**, and turn _data_ into **clear actions**
 
 End User Profile. Describe what your primary end user “looks like”. What are their capabilities? What are there deficiencies? Why? You need to keep focused on your end user so that you build a product that actually meets their need.
 
