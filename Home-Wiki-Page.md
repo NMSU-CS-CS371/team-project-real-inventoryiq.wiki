@@ -1,4 +1,9 @@
 # Welcome to the InventoryIQ wiki!
+### Meet the Team!
+Lalo
+Alex
+Cesar
+
 ## Problem Statement
 End User Profile. Describe what your primary end user “looks like”. What are their capabilities? What are there deficiencies? Why? You need to keep focused on your end user so that you build a product that actually meets their need.
 
@@ -15,4 +20,3 @@ Identify Key Assumptions. Write down what assumptions you are making about why y
 Define Minimum Viable Product. Detail what is the minimum set of features your product must have in order to be useful to a user. This is V1.0 of your product!
 
 Eat Your Own Dog Food. If at all possible, use your product yourself as it is nearing V1.0. If you simply cannot be a user (perhaps your product is for astronauts!), get a few early adopters to begin using your product. Pay them if necessary!
-### Creators: Lalo, Alex, Cesar
