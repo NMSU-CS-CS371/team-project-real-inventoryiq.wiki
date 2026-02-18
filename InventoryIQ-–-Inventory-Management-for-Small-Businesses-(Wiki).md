@@ -5,6 +5,7 @@
 * Cesar
 
 # Problem Statement 
+
 ### End User Profile 
 Primary user: Small Business Owner or Manager
 
@@ -24,8 +25,6 @@ User Deficiencies:
 What this means for InventoryIQ:
 
 Our product needs to be **quick**, **simple**, **mistake-resistant**, and turn _data_ into **clear actions**
-
-End User Profile. Describe what your primary end user “looks like”. What are their capabilities? What are there deficiencies? Why? You need to keep focused on your end user so that you build a product that actually meets their need.
 
 ### Specs 👾
 High Level Specification. Create a visually compelling draft product brochure. Why? This will keep you focused on providing the functionality that you promise in your brochure, which should be the most compelling functionality for the user.
