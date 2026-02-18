@@ -1,8 +1,8 @@
 # Welcome to the InventoryIQ wiki!
 ### Meet the Team!
-Lalo
-Alex
-Cesar
+* Lalo
+* Alex
+* Cesar
 
 ## Problem Statement
 End User Profile. Describe what your primary end user “looks like”. What are their capabilities? What are there deficiencies? Why? You need to keep focused on your end user so that you build a product that actually meets their need.
