@@ -1,2 +1,5 @@
 # Welcome to the InventoryIQ wiki!
-## Creators: Lalo, Alex, Cesar
+## Problem Statement
+
+## User Stories
+### Creators: Lalo, Alex, Cesar
