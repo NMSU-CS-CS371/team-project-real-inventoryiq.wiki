@@ -16,5 +16,7 @@ Define Minimum Viable Product. Detail what is the minimum set of features your p
 
 Eat Your Own Dog Food. If at all possible, use your product yourself as it is nearing V1.0. If you simply cannot be a user (perhaps your product is for astronauts!), get a few early adopters to begin using your product. Pay them if necessary!
 ## User Stories
+Quantify the Value Proposition. Briefly describe the value your product will create for the customer.
 
+Define Your Core. Describe the single thing that your product will do better than any others. This will help your project effort to focus on what really matters.
 ### Creators: Lalo, Alex, Cesar
