@@ -4,6 +4,9 @@
 * Alex
 * Cesar
 
+### Our Goal:
+Create a Simple, Efficient, and Easy-to-Manage inventory management system for Small Business Owners
+
 # Problem Statement 
 
 ### End User Profile 
