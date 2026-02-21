@@ -39,6 +39,7 @@ The system will:
 * Allow users to add, update, and remove inventory items
 * Generate basic inventory and low-stock reports
 * Provide a simple, clean interface focused on ease of use
+* Create a structured budget that prioritizes debt repayment while strategically reinvesting in business growth
 
 ### Value to our customers ❤️
 **Quality** and **Ease-of-Use** are top priorities.
