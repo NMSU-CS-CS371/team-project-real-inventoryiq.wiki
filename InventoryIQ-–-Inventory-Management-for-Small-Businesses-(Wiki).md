@@ -29,6 +29,7 @@ What this means for InventoryIQ:
 
 Our product needs to be **quick**, **simple**, **mistake-resistant**, and turn _data_ into **clear actions**
 
+
 ### Specs 👾
 High Level Specification. Create a visually compelling draft product brochure. Why? This will keep you focused on providing the functionality that you promise in your brochure, which should be the most compelling functionality for the user.
 
@@ -36,13 +37,16 @@ High Level Specification. Create a visually compelling draft product brochure. W
 Quantify the Value Proposition. Briefly describe the value your product will create for the customer.
 
 ### Why InventoryIQ?
-Define Your Core. Describe the single thing that your product will do better than any others. This will help your project effort to focus on what really matters.
+InventoryIQ will cater to Small Business Owners/Operators that have outgrown manual spreadsheets but feel overwhelmed by large-scale commercial inventory software. Our software will help small businesses focus more on their customers and products rather than the time consuming and boring tasks inventory management can bring.
 
 ### Business Model 💸
 Define Business Model. Describe how you will make money off your product. There are many ways: product purchase, subscriptions, ads, etc. What’s yours?
 
 ### Assumptions 🤔
-Identify Key Assumptions. Write down what assumptions you are making about why your product should be successful or is needed. Are you sure that you are right about each of these?
+
+Small Business Owners/Operators can spend at least 5+ hours a week due to manual inventory management. 
+
+Other large-scale commercial inventory softare can be costly, and hard to learn/navigate, especially for non tech savvy users.
 
 ### MVP (Minimum Viable Product) 
 Define Minimum Viable Product. Detail what is the minimum set of features your product must have in order to be useful to a user. This is V1.0 of your product!
