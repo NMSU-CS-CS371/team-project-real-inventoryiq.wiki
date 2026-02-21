@@ -49,7 +49,8 @@ InventoryIQ delivers _control_, _clarity_, and _scalable growth_ — **without**
 InventoryIQ will cater to Small Business Owners/operators who have outgrown manual spreadsheets but feel overwhelmed by large-scale commercial inventory software. Our software will help small businesses focus more on their customers and products rather than the time-consuming and boring tasks that inventory management can bring.
 
 ### Business Model 💸
-Define Business Model. Describe how you will make money from your product. There are many ways: product purchase, subscriptions, ads, etc. What’s yours?
+
+InventoryIQ will be a monthly based subscription 
 
 ### Assumptions 🤔
 
