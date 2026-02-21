@@ -31,24 +31,40 @@ Our product needs to be **quick**, **simple**, **mistake-resistant**, and turn _
 
 
 ### Specs 👾
-High Level Specification. Create a visually compelling draft product brochure. Why? This will keep you focused on providing the functionality that you promise in your brochure, which should be the most compelling functionality for the user.
+InventoryIQ will be built using **Python** for application logic and user interaction, and **SQL** for secure and structured data management.
+
+The system will:
+
+* Store and manage product data in a relational SQL database
+* Allow users to add, update, and remove inventory items
+* Generate basic inventory and low-stock reports
+* Provide a simple, clean interface focused on ease of use
 
 ### Value to our customers ❤️
-Quantify the Value Proposition. Briefly describe the value your product will create for the customer.
+**Quality** and **Ease-of-Use** are top priorities.
+
+InventoryIQ delivers _control_, _clarity_, and _scalable growth_ — **without** enterprise-level complexity.
 
 ### Why InventoryIQ?
-InventoryIQ will cater to Small Business Owners/Operators that have outgrown manual spreadsheets but feel overwhelmed by large-scale commercial inventory software. Our software will help small businesses focus more on their customers and products rather than the time consuming and boring tasks inventory management can bring.
+InventoryIQ will cater to Small Business Owners/operators who have outgrown manual spreadsheets but feel overwhelmed by large-scale commercial inventory software. Our software will help small businesses focus more on their customers and products rather than the time-consuming and boring tasks that inventory management can bring.
 
 ### Business Model 💸
-Define Business Model. Describe how you will make money off your product. There are many ways: product purchase, subscriptions, ads, etc. What’s yours?
+Define Business Model. Describe how you will make money from your product. There are many ways: product purchase, subscriptions, ads, etc. What’s yours?
 
 ### Assumptions 🤔
 
 Small Business Owners/Operators can spend at least 5+ hours a week due to manual inventory management. 
 
-Other large-scale commercial inventory softare can be costly, and hard to learn/navigate, especially for non tech savvy users.
+Other large-scale commercial inventory software can be costly, and hard to learn/navigate, especially for non-tech-savvy users.
 
 ### MVP (Minimum Viable Product) 
-Define Minimum Viable Product. Detail what is the minimum set of features your product must have in order to be useful to a user. This is V1.0 of your product!
+Version 1.0 of InventoryIQ will include:
+
+* Add, edit, and delete products
+* Track quantity in stock
+* Record sales and automatically update inventory
+* Low-stock alert system
+* Basic inventory report (current stock levels)
+
 ### Real-life Tests 📝
-Eat Your Own Dog Food. If at all possible, use your product yourself as it is nearing V1.0. If you simply cannot be a user (perhaps your product is for astronauts!), get a few early adopters to begin using your product. Pay them if necessary!
+COMING SOON 🤫
