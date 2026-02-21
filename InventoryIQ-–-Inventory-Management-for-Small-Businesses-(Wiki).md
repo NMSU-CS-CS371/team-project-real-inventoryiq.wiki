@@ -1,4 +1,4 @@
-# Welcome to the InventoryIQ wiki!
+# Welcome to the InventoryIQ Wiki!
 ### Meet the Team! 🔥
 * Lalo
 * Alex
