@@ -1,17 +1,17 @@
 # User Stories for InventoryIQ
 ## **1. Add New Inventory Item.**
-  ###  _Story_: As a store owner, I want to add mew products to my inventory so that I can keep track of all items my business holds.
+  ###  _Story_: As a store owner, I want to add new products to my inventory so that I can keep track of all items my business holds.
   ###  _Elaboration_: When the business acquires the new product or restocks an existing item, they need a way to register it in the system. The user should be able to input the details of the product.
  ###  _Constraints_: None.
  ### _Effort estimations_: 13.
  ### _Acceptance Test_: Add a new item with all the required data and verify it appears in the inventory list.
 
 ## **2. View Current Stock Levels**
-  ### _Story_: As a business owner, I want to take a look of the current quantity of all items in my inventory so that I can know what I have at any time.
+  ### _Story_: As a business owner, I want to take a look at the current quantity of all items in my inventory so that I can know what I have at any time.
   ### _Elaboration_: A feature of any inventory system is visibility into current stock. Users should be able to see a list of all items along with quantities.
   ### _Constraints_: Stock levels must reflect the most recent updates in real time.
   ### _Effort Estimations_: 8.
-  ### _Acceptance Rate_: After adding several items with known quantities, open stock view and confirm the quantities are correct.
+  ### _Acceptance Rate_: After adding several items with known quantities, open the stock view and confirm the quantities are correct.
 
 ## **3. Update Stock Quantity.**
   ### _Story_:  As an employee, I want to update the quantity of an existing inventory item so that the system reflects what was sold, received, or removed.
@@ -30,7 +30,7 @@
 
 ## **5. Generate Inventory Report.**
   ### _Story_: As a store manager, I want to generate a summary report of my inventory so that I can review the overall value, stock status, and category breakdown of my products.
-  ### _Elaboration_: Business managers need periodic snapshots of their inventory for financial planning and purchasing decisions. The report should include total item count, total inventory value, and a breakdown by category
+  ### _Elaboration_: Business managers need periodic snapshots of their inventory for financial planning and purchasing decisions. The report should include the total item count, total inventory value, and a breakdown by category
   ### _Constraints_: Report must reflect current data at the time of generation.
   ### _Effort Estimation_: 21
   ### _Acceptance Test_: Generate a report with a known set of inventory data and verify that item counts, total values, and category breakdowns are correct.
@@ -39,9 +39,9 @@
 ## **6. Search and Filter Inventory.**
   ### _Story_: As an employee, I want to search and filter inventory items by name, or category so that I can quickly locate a specific product without scrolling through the entire list.
   ### _Elaboration_: As inventory grows, finding a specific item manually becomes inefficient. A search bar and filter options allow employees to quickly locate items during fast-paced work situations.
-  ### _Constraints_:  Search must return results as the user type. Filters for category and stock status (in stock / low stock / out of stock)
+  ### _Constraints_:  Search must return results as the user types. Filters for category and stock status (in stock / low stock / out of stock)
   ### _Effort Estimation_: 8
-  ### _Acceptance Test_: Enter a product name in the search bar and confirm matching items appear. Search and confirm the correct item is returned. Apply a category filter and confirm only items from that category are shown.
+  ### _Acceptance Test_: Enter a product name in the search bar and confirm that matching items appear. Search and confirm that the correct item is returned. Apply a category filter and confirm only items from that category are shown.
 
 
 
