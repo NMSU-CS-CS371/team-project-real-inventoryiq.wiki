@@ -1,5 +1,5 @@
 # User Stories for InventoryIQ
-**1. Add New Inventory Item.**
+## **1. Add New Inventory Item.**
 
 _Story_: 
 * As a store owner, I want to add new products to my inventory so that I can keep track of all items my business holds.
