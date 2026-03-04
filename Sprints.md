@@ -10,7 +10,7 @@ Finish- March 4th
 
 **Sprint Goals:** 
 
-* Our first prototype will showcase basic ...
+* Our first prototype will showcase basic add products function, show low stock quantity, and unique logins.
 * Learn how to properly manage, control, and maximize Sprints
 * Update Sprint Wiki Page
 
