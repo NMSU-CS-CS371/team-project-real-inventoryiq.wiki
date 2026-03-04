@@ -2,31 +2,30 @@
 Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must follow the provided structure.
 
 # Sprint #1:
-### Sprint Date: 
+**Sprint Date:**
+
 Start- February 25th
 
 Finish- March 4th
 
-### Sprint Goals: 
+**Sprint Goals:** 
 * Our first prototype will showcase basic ...
 * Learn how to properly manage, control, and maximize Sprints
 * Update Sprint Wiki Page
 
-### Sprint Roles:
+**Sprint Roles:**
 Sprint _Scrum Master_: LALO!
 
 Sprint _Technical Lead_: ALEX!
 
-### Sprint Velocity: 
+**Sprint Velocity: **
 After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
 
-### Team Performance: 
+**Team Performance: **
 After the sprint is over, describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
 
-### Sprint Reflection: 
+**Sprint Reflection: **
 After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
-
-You need to create your GitHub wiki Sprints Page (following [this organization](https://nmsu.instructure.com/courses/1730298/pages/cs371-project-wiki-requirements)) and fill out the sprint goals data for each sprint, essentially planning what you hope to accomplish during each development sprint/iteration. You can describe what you plan to accomplish any way you want, but it should make sense, and referring to your user stories is probably a good thing. In some iterations you may also have to accomplish internal system development that does not easily equate to user stories, and you should somehow capture and describe these work tasks, too. Most sprints are two weeks, but sprint 3 is three weeks. The things you plan to accomplish do not need to be detailed -- perhaps about 5 per iteration is good.
 
 ### Sprint Workflow
 During each project iteration (sprint), the team will work on making progress on their project and all of its associated parts (coding, documentation, etc.). The following set of rules must be adhered to for project work. Sprint evaluation and grading will involve checking for these.
@@ -44,3 +43,5 @@ Before the end of a sprint, all work branches must be merged into the main branc
 All commits must have at least one issue number (as a hashtag) in its commit message.
 
 After merging, the team should review the work that was done, and should close any issues that have been completed. You should not have long-running generic issues, such as “Work on documentation” that you never close; rather, you should have specific issues, such as “Create domain model and integrate into Wiki” and then when they are done you should close them.
+
+You need to create your GitHub wiki Sprints Page (following [this organization](https://nmsu.instructure.com/courses/1730298/pages/cs371-project-wiki-requirements)) and fill out the sprint goals data for each sprint, essentially planning what you hope to accomplish during each development sprint/iteration. You can describe what you plan to accomplish any way you want, but it should make sense, and referring to your user stories is probably a good thing. In some iterations you may also have to accomplish internal system development that does not easily equate to user stories, and you should somehow capture and describe these work tasks, too. Most sprints are two weeks, but sprint 3 is three weeks. The things you plan to accomplish do not need to be detailed -- perhaps about 5 per iteration is good.
