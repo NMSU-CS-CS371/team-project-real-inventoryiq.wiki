@@ -1,5 +1,5 @@
 
-Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must have the following documentation:
+Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must follow the provided structure.
 
 # Sprint #1:
 ## Sprint Date: 
