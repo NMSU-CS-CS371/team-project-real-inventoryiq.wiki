@@ -1,17 +1,21 @@
 
 Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must have the following documentation:
 
-## Sprint Dates: 
-the begin and end dates of the sprint.
+# Sprint #1:
+## Sprint Date: 
+Start- February 25th
+
+Finish- March 4th
 
 ## Sprint Goals: 
-the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
+* Our first prototype will showcase basic ...
+* Learn how to properly manage, control, and maximize Sprints
+* Update Sprint Wiki Page
 
-## Sprint Scrum Master: 
-identify which team member is the scrum master for this sprint; this person should be ensuring that the sprint workflow rules are being followed, and that the items in the sprint grading rubric are being satisfied.
+## Sprint Roles:
+Sprint _Scrum Master_: LALO!
 
-## Sprint Technical Lead: 
-identify which team member is the technical lead for this sprint; this person should be ensuring that team individual work will fit together technically and will be able to work, and that every team member has something they are working on. They do not need to make all decisions, but if technical problems start arising, they should see it and call for meetings.
+Sprint _Technical Lead_: ALEX!
 
 ## Sprint Velocity: 
 After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
