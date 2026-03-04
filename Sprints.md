@@ -9,22 +9,27 @@ Start- February 25th
 Finish- March 4th
 
 **Sprint Goals:** 
+
 * Our first prototype will showcase basic ...
 * Learn how to properly manage, control, and maximize Sprints
 * Update Sprint Wiki Page
 
 **Sprint Roles:**
+
 Sprint _Scrum Master_: LALO!
 
 Sprint _Technical Lead_: ALEX!
 
-**Sprint Velocity: **
+**Sprint Velocity:**
+
 After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
 
-**Team Performance: **
+**Team Performance:**
+
 After the sprint is over, describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
 
-**Sprint Reflection: **
+**Sprint Reflection:**
+
 After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
 
 # Sprint Workflow
