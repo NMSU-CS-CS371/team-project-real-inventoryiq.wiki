@@ -32,6 +32,19 @@ After the sprint is over, describe what each team member contributed, and give a
 
 After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
 
+# Sprint #2:
+**Sprint Date:**
+
+**Sprint Goals:**
+
+**Sprint Roles:**
+
+**Sprint Velocity:**
+
+**Team Performance:**
+
+**Sprint Reflection:**
+
 # Sprint Workflow
 During each project iteration (sprint), the team will work on making progress on their project and all of its associated parts (coding, documentation, etc.). The following set of rules must be adhered to for project work. Sprint evaluation and grading will involve checking for these.
 
