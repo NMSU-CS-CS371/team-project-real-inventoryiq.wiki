@@ -27,7 +27,7 @@ After the sprint is over, describe what each team member contributed, and give a
 **Sprint Reflection: **
 After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
 
-### Sprint Workflow
+# Sprint Workflow
 During each project iteration (sprint), the team will work on making progress on their project and all of its associated parts (coding, documentation, etc.). The following set of rules must be adhered to for project work. Sprint evaluation and grading will involve checking for these.
 
 The Sprints Page in your GitHub wiki must be updated. This would be best done immediately after the demos in lab. Follow the page description on [GitHub wiki pages](https://nmsu.instructure.com/courses/1730298/pages/cs371-project-wiki-requirements). In particular, create content for the sprint velocity, team performance and sprint reflection on the past sprint; and then edit the goals and scrum master for the current (new) sprint.
