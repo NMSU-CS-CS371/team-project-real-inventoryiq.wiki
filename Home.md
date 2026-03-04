@@ -1,1 +1,1 @@
-Welcome to the team-project-real-inventoryiq wiki!
+Welcome to Team _InventoryIQ_ Wiki Page!
