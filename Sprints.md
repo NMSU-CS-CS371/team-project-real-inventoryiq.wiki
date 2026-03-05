@@ -22,20 +22,44 @@ Sprint _Technical Lead_: ALEX!
 
 **Sprint Velocity:**
 
-After the sprint is over, add up and report the total number of story points that were completed; the points must come from the completed issues.
+The team completed 4 out of 4 sprint issues, achieving all sprint goals.
 
 **Team Performance:**
 
-After the sprint is over, describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
+Alex:
+* 50% / 100%
+* Built code structure
+* Organized GitHub workstation
+
+Lalo:
+* 30% / 100%
+* Updated Sprint Page
+* Showcased Code to Professor
+
+Cesar:
+* 20% / 100%
+* Showcased website to Professor
 
 **Sprint Reflection:**
 
-After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
+Went well:
+* Showcased working prototype
+* Created initial foundation for workflow
+* Created process for Sprints
+
+Not so well:
+* Unorganized Sprint
+* Issues/Issues Fixed: documentation not present.
 
 # Sprint #2:
 **Sprint Date:**
 
+Start- March 4th
+
+End- March 25th
+
 **Sprint Goals:**
+
 
 **Sprint Roles:**
 
