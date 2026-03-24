@@ -88,4 +88,5 @@ _Effort Estimation_: 8
 
 ## Core Value 💎
 InventoryIQ's core value is _Extreme Usability_
+
 It provides small business owners with a fast, mistake-resistant, and action-oriented inventory system that **Eliminates** complexity and focuses only on what matters: _clear restocking decisions_, _real-time_ product insight, and _future insights to reinvest into your business_.
