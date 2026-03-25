@@ -106,6 +106,57 @@ Went Well:
 Not so Well:
 
 
+# Sprint #3:
+**Sprint Date:**
+
+Start- March 25th
+
+End- March 8th
+
+**Sprint Goals:**
+
+* Add SKU numbers
+
+* Unique database for logins
+
+* Low Stock Alerts
+
+* Assign prices for inventory
+
+* Calculate total value of products for all of inventory
+
+**Sprint Roles/Task Assignment:**
+
+Alex – Technical Lead
+* 
+
+Lalo – Scrum Master
+* 
+
+Cesar
+* 
+
+**Sprint Velocity:**
+
+Estimated Goals Reached: 
+
+Goals Reached:
+
+**Team Performance:**
+
+Alex:
+
+Lalo:
+
+Cesar:
+
+**Sprint Reflection:**
+
+Went Well:
+
+Not so Well:
+
+
 # Sprint Workflow
 During each project iteration (sprint), the team will work on making progress on their project and all of its associated parts (coding, documentation, etc.). The following set of rules must be adhered to for project work. Sprint evaluation and grading will involve checking for these.
 
