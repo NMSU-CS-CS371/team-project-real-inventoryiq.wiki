@@ -1,6 +1,7 @@
 
 Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must follow the provided structure.
 
+
 # Sprint #1:
 **Sprint Date:**
 
@@ -51,6 +52,7 @@ Not so well:
 * Unorganized Sprint
 * Issues/Issues Fixed: documentation not present.
 
+
 # Sprint #2:
 **Sprint Date:**
 
@@ -89,21 +91,31 @@ Cesar
 
 Estimated Goals Reached: 7/7
 
-Goals Reached:
+Goals Reached: 5/7
 
 **Team Performance:**
 
-Alex:
+Alex: 40 % / 100 %
 
-Lalo:
+Lalo: 40 % / 100
 
-Cesar:
+Cesar: 20 % / 100 %
 
 **Sprint Reflection:**
 
 Went Well:
 
+* Way more organized
+
+* Quality work
+
+* Great communication
+
 Not so Well:
+
+* Waited to start making big changes
+
+* Didn't get to all goals
 
 
 # Sprint #3:
@@ -123,7 +135,60 @@ End- March 8th
 
 * Assign prices for inventory
 
-* Calculate total value of products for all of inventory
+* Dashboard update for readability and useability
+
+* Calculate the total value of products for all of inventory
+
+**Sprint Roles/Task Assignment:**
+
+Alex – Technical Lead
+* Unique database for logins
+
+* Dashboard and database management polishing
+
+Lalo – Scrum Master
+* Calculate the total value of products for all of inventory
+
+* Add SKU numbers
+
+* Assign prices for inventory
+
+Cesar
+* Low Stock Alerts
+
+* Dashboard update for readability and useability
+
+**Sprint Velocity:**
+
+Estimated Goals Reached: 7/7
+
+Goals Reached:
+
+**Team Performance:**
+
+Alex:
+
+Lalo:
+
+Cesar:
+
+**Sprint Reflection:**
+
+Went Well:
+
+Not so Well:
+
+
+# Sprint #4:
+**Sprint Date:**
+
+Start- April 8th
+
+End- April 22nd
+
+**Sprint Goals:**
+
+* 
 
 **Sprint Roles/Task Assignment:**
 
