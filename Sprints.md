@@ -95,11 +95,17 @@ Goals Reached: 5/7
 
 **Team Performance:**
 
-Alex: 40 % / 100 %
+Alex: 
 
-Lalo: 40 % / 100
+* 40 % / 100 %
 
-Cesar: 20 % / 100 %
+Lalo: 
+
+* 40 % / 100
+
+Cesar: 
+
+* 20 % / 100 %
 
 **Sprint Reflection:**
 
@@ -123,7 +129,7 @@ Not so Well:
 
 Start- March 25th
 
-End- March 8th
+End- April 8th
 
 **Sprint Goals:**
 
