@@ -9,35 +9,46 @@ InventoryIQ is designed around a small set of main classes that each have a spec
 ### Main Classes
 
 * The **Product class** stores information about each inventory item.
-It tracks the product name, quantity, price, SKU, and low-stock level.
-Its job is to represent one inventory item.
+
+-It tracks the product name, quantity, price, SKU, and low-stock level.
+
+-Its job is to represent one inventory item.
 
 * The **Category class** is used to group products together.
-Its job is to organize the inventory into sections.
+
+-Its job is to organize the inventory into sections.
 
 * The **ProductForm class** handles user input for products.
-Its job is to make sure product data is valid before saving.
+
+-Its job is to make sure product data is valid before saving.
 
 * The **CategoryForm class** handles user input for categories.
-Its job is to make sure category data is valid before saving.
+
+-Its job is to make sure category data is valid before saving.
 
 * The **DashboardView class** controls the home page.
-Its job is to display inventory summaries, low stock items, and other useful information.
+
+-Its job is to display inventory summaries, low stock items, and other useful information.
 
 * The **ProductListView class** shows all products.
-Its job is to display products and allow filtering.
+
+-Its job is to display products and allow filtering.
 
 * The **CategoryDetailView class** shows one category and the products inside it.
-Its job is to let the user view grouped inventory.
+
+-Its job is to let the user view grouped inventory.
 
 * The **LowStockService class** checks which products are running low.
-Its job is to keep the low stock logic separate from the views.
+
+-Its job is to keep the low stock logic separate from the views.
 
 * The **CSVExport class** handles exporting inventory data.
-Its job is to generate a CSV file.
 
-* The **ExpenseCalculator class** calculates financials of inventory
-Its job is to calculate inventory value, expenses, and budget-related information.
+-Its job is to generate a CSV file.
+
+* The **ExpenseCalculator class** calculates financials of inventory.
+
+-Its job is to calculate inventory value, expenses, and budget-related information.
 
 ### Interaction Between Classes
 
