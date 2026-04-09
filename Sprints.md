@@ -168,6 +168,49 @@ Cesar
 
 Estimated Goals Reached: 7/7
 
+Goals Reached: 5.5/7
+
+**Team Performance:**
+
+Alex: 30 % / 100 %
+
+Lalo: 40 % / 100 %
+
+Cesar: 30 % / 100 %
+
+**Sprint Reflection:**
+
+Went Well: Presentation was on point, clean organization, lots done in a healthy amount of time, no real complications.
+
+Not so Well: Merge conflicts
+
+
+# Sprint #4:
+**Sprint Date:**
+
+Start- April 8th
+
+End- April 22nd
+
+**Sprint Goals:**
+
+* 
+
+**Sprint Roles/Task Assignment:**
+
+Alex – Technical Lead
+* 
+
+Lalo – Scrum Master
+* 
+
+Cesar
+* 
+
+**Sprint Velocity:**
+
+Estimated Goals Reached: 
+
 Goals Reached:
 
 **Team Performance:**
@@ -184,13 +227,12 @@ Went Well:
 
 Not so Well:
 
-
-# Sprint #4:
+# Sprint #5:
 **Sprint Date:**
 
-Start- April 8th
+Start- April 22nd
 
-End- April 22nd
+End- May 6th
 
 **Sprint Goals:**
 
