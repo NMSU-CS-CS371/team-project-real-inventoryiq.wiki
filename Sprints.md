@@ -194,17 +194,31 @@ End- April 22nd
 
 **Sprint Goals:**
 
-* 
+* add budgeting features and expense tracker
+
+* add email notifications
+
+* profit calculator
+
+* finance page updating
+
+* debt calculator
 
 **Sprint Roles/Task Assignment:**
 
 Alex – Technical Lead
+* add budgeting features and expense tracker
+
 * 
 
 Lalo – Scrum Master
+* finance page updating
+
 * 
 
 Cesar
+* add email notifications
+
 * 
 
 **Sprint Velocity:**
