@@ -194,7 +194,7 @@ End- April 22nd
 
 **Sprint Goals:**
 
-* add budgeting features and expense tracker
+* expense tracker
 
 * add email notifications
 
@@ -202,44 +202,40 @@ End- April 22nd
 
 * finance page updating
 
-* debt calculator
-
 **Sprint Roles/Task Assignment:**
 
 Alex – Technical Lead
-* add budgeting features and expense tracker
+* expense tracker
 
-* 
+* profit calculator 
 
 Lalo – Scrum Master
 * finance page updating
 
-* 
 
 Cesar
 * add email notifications
 
-* 
 
 **Sprint Velocity:**
 
-Estimated Goals Reached: 
+Estimated Goals Reached: 4/4
 
-Goals Reached:
+Goals Reached: 4/4
 
 **Team Performance:**
 
-Alex:
+Alex: 30%
 
-Lalo:
+Lalo: 40%
 
-Cesar:
+Cesar: 30%
 
 **Sprint Reflection:**
 
-Went Well:
+Went Well: Good demo, lots of new features
 
-Not so Well:
+Not so Well: features were not polished, not many goals
 
 # Sprint #5:
 **Sprint Date:**
@@ -250,22 +246,55 @@ End- May 6th
 
 **Sprint Goals:**
 
-* 
+* Polish inventory management
+
+* dashboard updates in activity center
+
+* Profits recalibration
+
+* email notification consistency
+
+* improve user functionality in categories
+
+* finance page reorganizing
+
+* update product and category page to match main dashboard
+
+* clean up code and add documentation
+
+* Wiki page updating
 
 **Sprint Roles/Task Assignment:**
 
 Alex – Technical Lead
-* 
+
+* Polish inventory management
+
+* dashboard updates in activity center
+
+* Profits recalibration
+
 
 Lalo – Scrum Master
-* 
+
+* update product and category page to match main dashboard
+
+* clean up code and add documentation
+
+* Wiki page updating
 
 Cesar
-* 
+
+* email notification consistency
+
+* improve user functionality in categories
+
+* finance page reorganizing
+
 
 **Sprint Velocity:**
 
-Estimated Goals Reached: 
+Estimated Goals Reached: 9/9
 
 Goals Reached:
 
