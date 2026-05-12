@@ -296,38 +296,19 @@ Cesar
 
 Estimated Goals Reached: 9/9
 
-Goals Reached:
+Goals Reached: 9/9
 
 **Team Performance:**
 
-Alex:
+Alex: 100 / 100
 
-Lalo:
+Lalo: 100 / 100
 
-Cesar:
+Cesar: 100 / 100
 
 **Sprint Reflection:**
 
-Went Well:
+Went Well: Great final project outcome, Smooth inventory management and usability, locked in for the last sprint
 
-Not so Well:
+Not so Well: Short demo, not enough time to expand on more features
 
-
-# Sprint Workflow
-During each project iteration (sprint), the team will work on making progress on their project and all of its associated parts (coding, documentation, etc.). The following set of rules must be adhered to for project work. Sprint evaluation and grading will involve checking for these.
-
-The Sprints Page in your GitHub wiki must be updated. This would be best done immediately after the demos in lab. Follow the page description on [GitHub wiki pages](https://nmsu.instructure.com/courses/1730298/pages/cs371-project-wiki-requirements). In particular, create content for the sprint velocity, team performance and sprint reflection on the past sprint; and then edit the goals and scrum master for the current (new) sprint.
-
-You must create/edit your GitHub issues at the beginning of the new sprint. Then you must select issues to work on for this sprint by assigning the milestone “Sprint#” to them (whatever the sprint number is). Issues that had the previous sprint’s milestone associated with them but were not closed should have their milestone tag removed and either left blank or have this sprint’s milestone added (if you intend to work on the issue). All selected issues must be assigned to one or two team members. Optional: If you are using the project work board, issues with this sprint’s milestone tag can be added to the Work Project “To Do” board.
-
-Team members should not be doing any work that is not associated with at least one GitHub issue (thus, you should have issues even for documentation and other tasks). If you are about to do work that cannot be associated with any existing issue, then create one and assign yourself! Optional: If you are using the project work board, each issue must be moved to the project board’s “Doing” and “Done” columns as it proceeds.
-
-Beginning in Sprint 2, all work must be done in a Git branch that is created either: a) for the team member’s project work (recommended); b) for the team member’s work for that sprint; or c) for work on a particular issue. See [the page on branching](https://nmsu.instructure.com/courses/1730298/pages/github-branching-and-merging) for more detail.
-
-Before the end of a sprint, all work branches must be merged into the main branch by using pull requests. You probably will be using pull requests to also merge work pushed to the main branch back into your development branch.
-
-All commits must have at least one issue number (as a hashtag) in its commit message.
-
-After merging, the team should review the work that was done, and should close any issues that have been completed. You should not have long-running generic issues, such as “Work on documentation” that you never close; rather, you should have specific issues, such as “Create domain model and integrate into Wiki” and then when they are done you should close them.
-
-You need to create your GitHub wiki Sprints Page (following [this organization](https://nmsu.instructure.com/courses/1730298/pages/cs371-project-wiki-requirements)) and fill out the sprint goals data for each sprint, essentially planning what you hope to accomplish during each development sprint/iteration. You can describe what you plan to accomplish any way you want, but it should make sense, and referring to your user stories is probably a good thing. In some iterations you may also have to accomplish internal system development that does not easily equate to user stories, and you should somehow capture and describe these work tasks, too. Most sprints are two weeks, but sprint 3 is three weeks. The things you plan to accomplish do not need to be detailed -- perhaps about 5 per iteration is good.
