@@ -1,5 +1,4 @@
-
-Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must follow the provided structure.
+# Sprints 
 
 
 # Sprint #1:
