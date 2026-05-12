@@ -1,4 +1,3 @@
-# Sprints 
 
 
 # Sprint #1:
