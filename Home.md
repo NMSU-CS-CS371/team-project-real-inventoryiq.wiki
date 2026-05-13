@@ -4,7 +4,7 @@ Welcome to the official Wiki home page for **InventoryIQ**.
 
 InventoryIQ is an inventory management system designed to help users track products, manage inventory data, and view useful business information in one organized dashboard. Our goal is to create a simple, reliable, and user-friendly tool for managing inventory more efficiently.
 
-## InventoryIQ Team Members:
+## InventoryIQ Team Members
 
 - Lalo 
 
