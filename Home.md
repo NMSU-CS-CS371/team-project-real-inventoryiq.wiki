@@ -36,3 +36,7 @@ Use the links below to navigate through our project documentation.
 
 - https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/Sprints
 
+### Verification and Validation Testing
+
+- https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/Testing
+
