@@ -18,7 +18,7 @@ Use the links below to navigate through our project documentation.
 
 ### Project Overview
 
-- https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/InventoryIQ-%E2%80%93-Business-Assistant-(Wiki)
+- https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/Project-Overview
 
 ### Requirements
 
