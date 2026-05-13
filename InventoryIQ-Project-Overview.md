@@ -1,4 +1,4 @@
-# InventoryIQ Project Overview!
+
 ### Meet the Team! 🔥
 * Lalo
 * Alex
