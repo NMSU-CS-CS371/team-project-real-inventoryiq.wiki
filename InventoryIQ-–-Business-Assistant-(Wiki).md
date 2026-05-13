@@ -1,4 +1,4 @@
-# Welcome to the InventoryIQ Wiki!
+# InventoryIQ Project Overview!
 ### Meet the Team! 🔥
 * Lalo
 * Alex
@@ -68,5 +68,4 @@ Version 1.0 of InventoryIQ will include:
 * Low-stock alert system
 * Basic inventory report (current stock levels)
 
-### Real-life Tests 📝
-COMING SOON 🤫
+
