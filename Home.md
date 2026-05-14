@@ -26,6 +26,10 @@ Use the links below to navigate through our project documentation.
 
 - https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/User-Stories
 
+### Non Functional Requirements
+
+ - https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/Non%E2%80%90Functional-Requirements
+
 ### Design Documentation
 
 - https://github.com/NMSU-CS-CS371/team-project-real-inventoryiq/wiki/Domain-Model
